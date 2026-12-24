@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Paper-Conference | Giacomo Golluccio</title>
+    <link>http://localhost:1313/publication_types/paper-conference/</link>
+      <atom:link href="http://localhost:1313/publication_types/paper-conference/index.xml" rel="self" type="application/rss+xml" />
+    <description>Paper-Conference</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 03 Jul 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu7729264130191091259.png</url>
+      <title>Paper-Conference</title>
+      <link>http://localhost:1313/publication_types/paper-conference/</link>
+    </image>
+    
+    <item>
+      <title>When Local Optimization is Bad: Learning What to (Not) Maximize in the Null-Space for Redundant Robot Control</title>
+      <link>http://localhost:1313/publication/author/codit2023/</link>
+      <pubDate>Mon, 03 Jul 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/author/codit2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>From Pixels to Points to Attention: Deep Models for Online Robot Collision Detection</title>
+      <link>http://localhost:1313/publication/author/med2026/</link>
+      <pubDate>Mon, 06 Dec 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/author/med2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Robotic Weight-based Object Relocation in Clutter via Tree-based Q-learning Approach using Breadth and Depth Search Techniques</title>
+      <link>http://localhost:1313/publication/author/icar2021/</link>
+      <pubDate>Mon, 06 Dec 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/author/icar2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Task-motion Planning via Tree-based Q-learning Approach for Robotic Object Displacement in Cluttered Spaces</title>
+      <link>http://localhost:1313/publication/author/icinco2021/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/author/icinco2021/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

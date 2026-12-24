@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Motion Planning - Task Planning - Reinforcement Learning | Giacomo Golluccio</title>
+    <link>http://localhost:1313/tags/motion-planning---task-planning---reinforcement-learning/</link>
+      <atom:link href="http://localhost:1313/tags/motion-planning---task-planning---reinforcement-learning/index.xml" rel="self" type="application/rss+xml" />
+    <description>Motion Planning - Task Planning - Reinforcement Learning</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 07 Oct 2022 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu7729264130191091259.png</url>
+      <title>Motion Planning - Task Planning - Reinforcement Learning</title>
+      <link>http://localhost:1313/tags/motion-planning---task-planning---reinforcement-learning/</link>
+    </image>
+    
+    <item>
+      <title>Objects Relocation in Clutter with Robot Manipulators via Tree-based Q-Learning Algorithm</title>
+      <link>http://localhost:1313/publication/author/jint2022/</link>
+      <pubDate>Fri, 07 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/author/jint2022/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

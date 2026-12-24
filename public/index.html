@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta name="generator" content="Hugo 0.136.5"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giacomo Golluccio — Option 12 (experience first)</title>
+<style>
+  :root { --bg:#0a1628; --bg2:#0f2140; --grid:rgba(120,170,255,.08); --ink:#e6f0ff; --muted:#8aa4c8; --amber:#ffb020; --blue:#4da3ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background: radial-gradient(ellipse at 70% 20%, var(--bg2), var(--bg) 70%); color:var(--ink); font-family: -apple-system, "Segoe UI", Arial, sans-serif; min-height:100vh; line-height:1.6; overflow-x:hidden;
+         background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 40px 40px; }
+  a { color:var(--blue); }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 28px; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:24px 0; font-family: "SF Mono", Menlo, monospace; font-size:13px; color:var(--muted); }
+  nav a { color:var(--muted); text-decoration:none; margin-left:20px; }
+  nav a:hover { color:var(--amber); }
+  .hero { display:grid; grid-template-columns: 1fr 1fr; gap:30px; align-items:center; min-height:70vh; padding:20px 0 60px; }
+  .eyebrow { color:var(--amber); font-family: "SF Mono", Menlo, monospace; font-size:13px; letter-spacing:.12em; text-transform:uppercase; }
+  h1 { font-size:66px; line-height:1; letter-spacing:-.035em; margin:16px 0 18px; font-weight:800; }
+  .role { color:var(--blue); font-size:19px; margin:0 0 22px; }
+  .bio { color:var(--muted); max-width:500px; margin:0 0 32px; }
+  .btn { display:inline-block; background:var(--amber); color:#0a1628; padding:13px 22px; text-decoration:none; font-weight:700; border-radius:4px; margin:0 10px 10px 0; }
+  .btn.ghost { background:transparent; color:var(--ink); border:1px solid rgba(230,240,255,.3); }
+  .btn:hover { filter:brightness(1.1); }
+  .socials { display:flex; gap:16px; flex-wrap:wrap; font-family: "SF Mono", Menlo, monospace; font-size:13px; }
+  .socials a { color:var(--muted); text-decoration:none; }
+  .socials a:hover { color:var(--amber); }
+  .arm-wrap { position:relative; height:440px; }
+  svg { width:100%; height:100%; overflow:visible; }
+  .base { fill:#1e3556; stroke:var(--blue); stroke-width:2; }
+  .link { fill:none; stroke:var(--blue); stroke-width:16; stroke-linecap:round; opacity:.9; }
+  .link.l1 { animation: sweep1 8s ease-in-out infinite alternate; transform-origin:200px 360px; }
+  .link.l2 { animation: sweep2 8s ease-in-out infinite alternate; transform-origin:280px 220px; }
+  .joint { fill:var(--amber); stroke:#0a1628; stroke-width:3; }
+  .tool { fill:none; stroke:var(--amber); stroke-width:2; stroke-dasharray:4 6; animation: dash 3s linear infinite; }
+  .target { fill:none; stroke:var(--amber); stroke-width:2; animation: pulse 2s ease-out infinite; transform-origin:center; }
+  .label { fill:var(--muted); font-family: "SF Mono", Menlo, monospace; font-size:11px; }
+  @keyframes sweep1 { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+  @keyframes sweep2 { from { transform: rotate(18deg); } to { transform: rotate(-22deg); } }
+  @keyframes dash { to { stroke-dashoffset: -40; } }
+  @keyframes pulse { 0% { opacity:1; transform:scale(.6);} 100% { opacity:0; transform:scale(1.6);} }
+
+  .panel { background: rgba(15,33,64,.6); border:1px solid rgba(120,170,255,.2); border-radius:10px; padding:26px 28px; margin-bottom:18px; }
+  .panel h2 { font-family: "SF Mono", Menlo, monospace; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--amber); margin:0 0 16px; font-weight:600; }
+
+   
+  .job { display:flex; gap:16px; padding:18px 0; border-top:1px solid rgba(120,170,255,.12); }
+  .job:first-of-type { border-top:0; padding-top:0; }
+  .job .title { font-size:17px; font-weight:600; color:var(--ink); }
+  .job .company { font-size:15px; color:var(--ink); }
+  .job .company a { color:var(--ink); text-decoration:none; }
+  .job .company a:hover { color:var(--amber); }
+  .job .date { font-family: "SF Mono", Menlo, monospace; font-size:13px; color:var(--muted); margin-top:2px; }
+  .job .desc { font-size:14px; color:var(--muted); margin-top:6px; }
+  .job .desc ul { margin:4px 0 0; padding-left:18px; }
+  .job .desc li { margin-bottom:2px; }
+  .job .more { font-family: "SF Mono", Menlo, monospace; font-size:12px; margin-top:8px; }
+  .job .more a { margin-right:14px; }
+
+  .cols { display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+  .proj h3 { margin:0 0 6px; font-size:16px; color:var(--blue); }
+  .proj p { margin:0 0 6px; color:var(--muted); font-size:14px; }
+  .proj .links { font-family: "SF Mono", Menlo, monospace; font-size:12px; margin-bottom:16px; }
+  .proj .links a { margin-right:14px; }
+
+  .pub { padding:14px 0; border-top:1px solid rgba(120,170,255,.12); }
+  .pub { display:flex; gap:20px; align-items:center; justify-content:space-between; }
+  .pub .ptext { flex:1; min-width:0; }
+  .pub .thumb { flex:0 0 120px; width:120px; height:80px; object-fit:contain; background:rgba(255,255,255,.04); border-radius:6px; border:1px solid rgba(120,170,255,.2); padding:4px; }
+  @media (max-width:860px){ .pub { flex-direction:column-reverse; align-items:stretch; } .pub .thumb { width:100%; height:140px; flex:none; } }
+  .pgrid { display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+  .pcard { border:1px solid rgba(120,170,255,.15); border-radius:8px; padding:22px; background:rgba(10,22,40,.5); }
+  .ptitle { font-family: "SF Mono", Menlo, monospace; font-size:15px; color:var(--blue); margin-bottom:10px; }
+  .pcard p { color:var(--muted); font-size:14px; margin:0 0 14px; }
+  .pcard .links a { font-family: "SF Mono", Menlo, monospace; font-size:12px; }
+  @media (max-width:860px){ .pgrid { grid-template-columns:1fr; } }
+  .authors { font-size:13px; color:var(--muted); margin-top:4px; }
+  .authors strong { color:var(--ink); font-weight:600; }
+  .subh { font-family: -apple-system, "Segoe UI", Arial, sans-serif; font-size:17px; color:var(--ink); margin:30px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--amber); font-weight:700; letter-spacing:-.01em; }
+  .pub.empty .t { color:var(--muted); font-style:italic; }
+  .pub:first-of-type { border:0; padding-top:0; }
+  .pub .t { font-size:16px; }
+  .pub .v { color:var(--muted); font-size:13px; margin-top:2px; }
+  .pub .links { margin-top:6px; font-family: "SF Mono", Menlo, monospace; font-size:12px; }
+  .pub .links a { margin-right:14px; }
+  .star { color:var(--amber); }
+
+  footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:30px 0 50px; color:var(--muted); font-size:14px; font-family: "SF Mono", Menlo, monospace; border-top:1px solid rgba(120,170,255,.15); margin-top:30px; }
+  footer a { color:var(--amber); text-decoration:none; margin-left:14px; }
+  @media (max-width:860px){ .hero,.cols{grid-template-columns:1fr} h1{font-size:46px} .arm-wrap{height:320px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <span>GG / robot-perception</span>
+    <div><a href="#experience">experience</a><a href="#projects">projects</a><a href="#research">research</a><a href="#contact">contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <div class="eyebrow">● online — perception &amp; learning</div>
+      <h1>Giacomo Golluccio</h1>
+      <p class="role">Lead Robot Learning &amp; AI Product Manager @ Stellantis</p>
+      <p class="bio">I teach robot arms and cars to perceive the world and move through it safely. PhD in Robotics &amp; AI, visiting researcher at KUKA.</p>
+      <a class="btn" href="/uploads/resume.pdf">Download CV</a><a class="btn ghost" href="#research">View research</a>
+      <div class="socials" style="margin-top:14px">
+        <a href="https://github.com/g-golluccio">GitHub</a>
+        <a href="https://www.linkedin.com/giacomogolluccio">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=i7cfd-4AAAAJ&amp;hl=it&amp;oi=ao">Google Scholar</a>
+        <a href="mailto:golluccio.giacomo@gmail.com">E-mail</a>
+      </div>
+    </div>
+
+    <div class="arm-wrap">
+      <svg viewBox="0 0 460 440" aria-hidden="true">
+        <circle class="target" cx="380" cy="120" r="14"/>
+        <ellipse class="base" cx="200" cy="385" rx="70" ry="18"/>
+        <rect class="base" x="170" y="330" width="60" height="55" rx="6"/>
+        <g class="link l1"><line x1="200" y1="360" x2="200" y2="220"/></g>
+        <circle class="joint" cx="200" cy="360" r="10"/>
+        <g class="link l2"><line x1="200" y1="220" x2="300" y2="150"/></g>
+        <circle class="joint" cx="200" cy="220" r="9"/>
+        <circle class="joint" cx="300" cy="150" r="9"/>
+        <path class="tool" d="M300 150 L380 120"/>
+        <text class="label" x="312" y="140">EE</text>
+        <text class="label" x="20" y="30">J1 ▸ 42.0°</text>
+        <text class="label" x="20" y="48">J2 ▸ -18.5°</text>
+        <text class="label" x="20" y="66">collision: 0.02 ms</text>
+      </svg>
+    </div>
+  </header>
+
+  <div class="panel" id="experience">
+    <h2>// Experience</h2>
+
+    <div class="job">
+      <div>
+        <div class="title">Lead Robot Learning &amp; AI Product Manager</div>
+        <div class="company"><a href="https://stellantis.it/">Stellantis</a> · Full-time · Advanced Robotics, AI &amp; Data Analytics</div>
+        <div class="date">Spring 2026 – Present · Turin, Italy</div>
+        <div class="desc">
+          <ul>
+            <li><strong>Lead Robot Learning</strong>
+              <ul>
+                <li>Leading the development of VLA and VLM models for humanoid robotics and embodied AI applications</li>
+                <li>Designing and integrating robot learning pipelines for manipulation tasks, leveraging imitation learning, foundation models, and simulation environments</li>
+              </ul>
+            </li>
+            <li><strong>AI Product Manager</strong>
+              <ul>
+                <li>Leveraged Agentic AI to automate the creation of vehicle ECU configuration files, reducing manual effort and improving consistency</li>
+                <li>Defined product requirements, managed cross-functional stakeholders, and translated regulatory requirements into technical specifications in the context of strategic partnerships with Chinese OEMs</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="title">Autonomous Driving Engineer</div>
+        <div class="company"><a href="https://stellantis.it/">Stellantis</a> · Full-time</div>
+        <div class="date">2021 – Spring 2026 · Perception &amp; Sensor Fusion team</div>
+        <div class="desc">
+          <ul>
+            <li>Perception and sensor fusion for L2+ and L3 autonomous driving systems</li>
+            <li>Perception algorithms leveraging deep learning</li>
+            <li>Large-scale evaluation of perception modules</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="title">Autonomous Driving Engineer</div>
+        <div class="company">DXC Luxoft · External, for Stellantis</div>
+        <div class="date">2021 – Present</div>
+        <div class="desc">Perception and sensor fusion for L2+ and L3 systems.</div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="title">Visiting Researcher</div>
+        <div class="company"><a href="#">KUKA Deutschland GmbH</a> · Technology &amp; Innovation Centre</div>
+        <div class="date">2022 · 9 months</div>
+        <div class="desc">
+          <ul>
+            <li>Perception algorithms for robot collision detection to speed up motion planning</li>
+            <li>Experiments with a KUKA Agilus manipulator</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="title">Researcher Fellow · Multi-Robot Control for the Environment (C4E) Project</div>
+        <div class="company">University of Cassino and Southern Lazio × CIRA</div>
+        <div class="date">2019</div>
+        <div class="desc">Developed distributed multi-robot control for a drone team performing environmental monitoring.</div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="title">PhD, Robotics &amp; Artificial Intelligence</div>
+        <div class="company">University of Cassino and Southern Lazio</div>
+        <div class="date">2019 – 2023 · Robot Planning and Control with Machine Learning</div>
+        <div class="more"><a href="https://iris.unicas.it/retrieve/6c548b20-5ed3-4bd6-9dff-b0b838941bcf/Tesi_dottorato_Unicas_35_GOLLUCCIO_Giacomo.pdfppoiu8i9">Read thesis</a></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="title">MSc &amp; BSc, Computer Engineering</div>
+        <div class="company">University of Cassino and Southern Lazio</div>
+        <div class="date">2016 – 2020</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="research">
+    <h2>// Publications</h2>
+    <h3 class="subh">Author</h3>
+    <div class="pub"><div class="ptext"><div class="t"><span class="star">★</span> From Pixels to Points to Attention: Deep Models for Online Robot Collision Detection</div><div class="v">IEEE MED 2026 · Mediterranean Conference on Control and Automation</div><div class="authors"><strong>Giacomo Golluccio</strong>, Daniele Di Vito, Gianluca Antonelli, Alessandro Marino</div>
+      <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/11598400">Paper</a><a href="https://www.youtube.com/watch?v=eqxJ16iVA1o">Video</a></div></div><img class="thumb" src="/img/pubs/med2026.png" alt=""></div>
+        <div class="pub"><div class="ptext"><div class="t"><span class="star">★</span> Deep Learning-based Collision Detection Framework for Robot Tasks in Clutter</div><div class="v">Robotica · 2025</div><div class="authors"><strong>Giacomo Golluccio</strong>, Daniele Di Vito, Gianluca Antonelli, Alessandro Marino</div>
+      <div class="links"><a href="https://www.cambridge.org/core/journals/robotica/article/abs/deep-learningbased-collision-detection-framework-for-robot-tasks-in-clutter/FE07A6D9E4E35A0116A76AEB26C6E6F0">Paper</a><a href="https://www.youtube.com/watch?v=0gtcNsYazLA">Video</a></div></div><img class="thumb" src="/img/pubs/robotica2025.jpg" alt=""></div>
+    <div class="pub"><div class="ptext"><div class="t"><span class="star">★</span> When Local Optimization is Bad: Learning What to (Not) Maximize in the Null-Space for Redundant Robot Control</div><div class="v">CODIT · 2023</div><div class="authors"><strong>Giacomo Golluccio</strong>, Paolo Di Lillo, Alessandro Marino, Gianluca Antonelli</div>
+      <div class="links"><a href="https://ieeexplore.ieee.org/document/10284456">Paper</a><a href="https://doi.org/10.1109/CoDIT58514.2023.10284456">DOI</a></div></div><img class="thumb" src="/img/pubs/codit2023.jpg" alt=""></div>
+    <div class="pub"><div class="ptext"><div class="t"><span class="star">★</span> Objects Relocation in Clutter with Robot Manipulators via Tree-based Q-Learning Algorithm</div><div class="v">Journal of Intelligent &amp; Robotic Systems · 2022</div><div class="authors"><strong>Giacomo Golluccio</strong>, Paolo Di Lillo, Daniele Di Vito, Alessandro Marino, Gianluca Antonelli</div>
+      <div class="links"><a href="https://link.springer.com/article/10.1007/s10846-022-01719-9">Paper</a><a href="https://www.youtube.com/watch?v=2aTqmWzmiJ8">Video</a></div></div><img class="thumb" src="/img/pubs/jint2022.jpg" alt=""></div>
+    <div class="pub"><div class="ptext"><div class="t">Robotic Weight-based Object Relocation in Clutter via Tree-based Q-learning Approach</div><div class="v">ICAR · 2021</div><div class="authors"><strong>Giacomo Golluccio</strong>, Daniele Di Vito, Alessandro Marino, Gianluca Antonelli</div>
+      <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/9659471">Paper</a><a href="https://www.youtube.com/watch?v=6z7Cppao-gM">Video</a></div></div><img class="thumb" src="/img/pubs/icar2021.jpg" alt=""></div>
+    <div class="pub"><div class="ptext"><div class="t">Task-motion Planning via Tree-based Q-learning Approach for Robotic Object Displacement in Cluttered Spaces</div><div class="v">ICINCO · 2021 · 18th International Conference on Informatics in Control, Automation and Robotics</div><div class="authors"><strong>Giacomo Golluccio</strong>, Daniele Di Vito, Alessandro Marino, Alessandro Bria, Gianluca Antonelli</div><div class="links"><a href="https://www.scitepress.org/Papers/2021/105426/105426.pdf">Paper</a></div></div><img class="thumb" src="/img/pubs/icinco2021.png" alt=""></div>
+    <div class="pub"><div class="ptext"><div class="t">Robot Dynamics Identification: A Reproducible Comparison With Experiments on the Kinova Jaco</div><div class="v">RAM · 2021</div><div class="authors"><strong>Giacomo Golluccio</strong>, Giuseppe Gillini, Alessandro Marino, Gianluca Antonelli</div>
+      <div class="links"><a href="https://ieeexplore.ieee.org/document/9152028">Paper</a><a href="http://ieee-dataport.org/open-access/robot-dynamics-identification">Code &amp; dataset</a></div></div><img class="thumb" src="/img/pubs/ram2021.png" alt=""></div>
+    <h3 class="subh">Co-Author</h3>
+    <div class="pub empty"><div class="ptext"><div class="t">Da completare</div></div></div>
+  </div>
+
+  <div class="panel" id="projects">
+    <h2>// Projects</h2>
+    <div class="pgrid">
+      <div class="pcard">
+        <div class="ptitle">C4E — Crowd for the Environment</div>
+        <p>The C4E - Crowd for the Environment project aims at developing an innovative framework for the detection and monitoring of illegal spills, such as illegal landfills, micro-dumps or illegal releases in surface waters, and the organization of subsequent monitoring actions on site. The processes developed must be able to make more efficient and effective the action of the organizations responsible for environmental and territorial protection, using information acquired from heterogeneous monitoring systems (e.g. alerts on social media) and processed by computer systems operating at a high level of automation through the application of NLP techniques.</p>
+        <div class="links"><a href="https://sites.google.com/view/c4e-crowdfortheenvironment/home-page?pli=1&amp;authuser=0">Project website</a></div>
+      </div>
+      <div class="pcard">
+        <div class="ptitle">TARMEM</div>
+        <p>The general aim of the project is to develop planning, coordination and communication tools for the distributed control of a team of aerial and aquatic robots for autonomous long-running monitoring missions in marine environments.</p>
+        <div class="links"><a href="https://www.tarmem.org/">Project website</a></div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <span>golluccio.giacomo@gmail.com</span>
+    <span><a href="https://github.com/g-golluccio">GitHub</a><a href="https://www.linkedin.com/giacomogolluccio">LinkedIn</a><a href="https://scholar.google.com/citations?user=i7cfd-4AAAAJ&amp;hl=it&amp;oi=ao">Scholar</a></span>
+  </footer>
+</div>
+</body>
+</html>

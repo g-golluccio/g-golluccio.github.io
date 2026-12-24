@@ -79,9 +79,11 @@ work:
     date_end: ''
     summary: |2-
       Responsibilities include:
-      - Worked in the Perception and Sensor Fusion team for L2+ and L3 autonomous driving systems
-      - Developed perception algorithms leveraging deep learning approaches
-      - Conducted large-scale evaluation of perception modules
+        Large-scale evaluation of multimodal pipelines (Camera, Radar and LiDAR)
+        Applied Foundation Models for perception tasks
+        Gaussian Splatting and depth estimation for 3D reconstruction
+        Lane prediction for highway/urban driving scenarios
+        Closed-loop simulation for validation of perception algorithms
 
   - position: Autonomous Driving Engineer - Robot Perception
     company_name: DXC Luxoft (External for Stellantis)
