@@ -5,12 +5,44 @@
     <link>http://localhost:1313/publication/co-author/</link>
       <atom:link href="http://localhost:1313/publication/co-author/index.xml" rel="self" type="application/rss+xml" />
     <description>Co-Author</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 01 Jan 2022 00:00:00 +0000</lastBuildDate>
     <image>
       <url>http://localhost:1313/media/icon_hu7729264130191091259.png</url>
       <title>Co-Author</title>
       <link>http://localhost:1313/publication/co-author/</link>
     </image>
+    
+    <item>
+      <title>Parkinson&#39;s Disease aided Diagnosis: Online Symptoms Detection by a Low-Cost Wearable Inertial Measurement Unit</title>
+      <link>http://localhost:1313/publication/co-author/memea2022/</link>
+      <pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/co-author/memea2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Realization and Validation of Data IMU Simulator for Detection and Classification of Tremor in Parkinson&#39;s disease</title>
+      <link>http://localhost:1313/publication/co-author/aitim2021/</link>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/co-author/aitim2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Operation Principle and Perspective Performances of Metal Oxide Vacuum Field Effect Transistor-MOVFET</title>
+      <link>http://localhost:1313/publication/co-author/epe2020/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/co-author/epe2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Development and assessment of a movement disorder simulator based on inertial data</title>
+      <link>http://localhost:1313/publication/co-author/sensors2022/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/co-author/sensors2022/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>
